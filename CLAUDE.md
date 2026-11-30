@@ -2,7 +2,7 @@
 
 @.claude/PLATFORM-RULES.md
 
-> **RETIRED by D-072 (2026-10-17).** There is no separate I/O node any more: blind spot and immobilizer moved to `vehicle-safety-node` (the Cortex-M4 safety partition of the STM32H755), power management and park mode to `vehicle-rt-core` (Cortex-M7). This repo holds no code and stays as it is until it is archived. The text below is the original plan, kept for reference.
+> **RETIRED by D-072 (2026-10-17).** There is no separate I/O node any more: blind spot and immobilizer moved to `vehicle-safety-node` (the separate STM32G474RE safety MCU, D-118), power management and park mode to `vehicle-rt-core` (Cortex-M7). This repo holds no code and stays as it is until it is archived. The text below is the original plan, kept for reference.
 
 ## What this repo is
 
